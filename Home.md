@@ -1,0 +1,2 @@
+Welcome to the - wiki!
+![มือปืนรับจ้าง](https://image.jimcdn.com/app/cms/image/transf/dimension=410x10000:format=png/path/s631c12b110c57161/image/ibca07ef8d4be93b5/version/1499358611/%E0%B8%A1-%E0%B8%AD%E0%B8%9B-%E0%B8%99%E0%B8%A3-%E0%B8%9A%E0%B8%88-%E0%B8%B2%E0%B8%87-banner-www-mupuen-com.png)
